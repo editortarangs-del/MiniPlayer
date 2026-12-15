@@ -3,7 +3,7 @@
 **A clean, fast video player for Android, with a powerful player inside.**
 It is built on libVLC, so it plays practically anything you put on your phone: HEVC/H.265 (including 10-bit), AV1, VP9, H.264, MKV/MP4/AVI/WebM, AC3/EAC3/DTS/TrueHD audio, and embedded or external subtitles.
 
-Current version: **4.5** · Android 8.0 and newer · English and हिन्दी
+Current version: **4.6** · Android 8.0 and newer · English and हिन्दी
 
 ---
 
@@ -62,9 +62,15 @@ Current version: **4.5** · Android 8.0 and newer · English and हिन्द
 - Clock, battery, "ends at" time, tap the duration for remaining time.
 - Keyboard / TV remote: Space or K play/pause · ← → or J L seek · N / P next/previous · M mute · F fill · C subtitles · `.` next frame.
 
-### YouTube download (personal use)
-Tap ⬇ on Home and paste a link, or share a video from the YouTube app → **MiniPlayer**.
-Choose 1080p / 720p (merged on the phone), 360p, or audio only. Files are saved to `Movies/MiniPlayer`.
+### Video downloader
+Tap ⬇ on Home (or share a link to **MiniPlayer**, or press **Download** in the Network stream window) and paste a link:
+- **YouTube** (personal use): choose 1080p / 720p (merged on the phone), 360p, or audio only.
+- **Direct links** (`.mp4`, `.mkv`, `.webm`, `.mov`, `.mp3` …): downloaded over **6 connections at once** when the server allows it, with speed and time left in the notification, automatic retry and resume of broken pieces.
+- **HLS streams** (`.m3u8`): picks the best quality and joins all the pieces into one file (`.ts` or `.mp4`).
+- **Cancel** from the notification at any time.
+
+Files are saved to `Movies/MiniPlayer` and show up in the app.
+Not supported: webpage links (a site's "watch" page), live streams, encrypted/DRM streams, DASH (`.mpd`). Some HLS streams keep the sound in a separate list; those may save without audio.
 
 ### Network streams
 ⋮ → **Network stream (URL)**: paste a direct link (`.mp4`, `.mkv`, `.m3u8`, `.mpd`, `rtsp://`). A link you copied is filled in automatically.
@@ -82,7 +88,7 @@ English (default) and full Hindi. **Settings → Language**: Follow the device /
 | What | Folder |
 |---|---|
 | Screenshots | `Pictures/MiniPlayer` |
-| YouTube downloads | `Movies/MiniPlayer` |
+| Downloads (YouTube and links) | `Movies/MiniPlayer` |
 
 ---
 
@@ -90,6 +96,7 @@ English (default) and full Hindi. **Settings → Language**: Follow the device /
 
 | Version | Changes |
 |---|---|
+| 4.6 | Video downloader for direct links and HLS streams: parallel connections, speed and time left, cancel. |
 | 4.5 | Network streams: saved links list, free test streams, clipboard paste, and a Stream buffer setting. |
 | 4.4 | Sort videos, NEW and ✓ Watched badges, mark watched/unwatched, remove items from Recently watched, thumbnails for files Android can't preview. |
 | 4.3.1 | Removed the big "Continue watching" card. The round resume button is back on Home. |
