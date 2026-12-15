@@ -3,7 +3,7 @@
 **A clean, fast video player for Android, with a powerful player inside.**
 It is built on libVLC, so it plays practically anything you put on your phone: HEVC/H.265 (including 10-bit), AV1, VP9, H.264, MKV/MP4/AVI/WebM, AC3/EAC3/DTS/TrueHD audio, and embedded or external subtitles.
 
-Current version: **4.4** · Android 8.0 and newer · English and हिन्दी
+Current version: **4.5** · Android 8.0 and newer · English and हिन्दी
 
 ---
 
@@ -66,6 +66,12 @@ Current version: **4.4** · Android 8.0 and newer · English and हिन्द
 Tap ⬇ on Home and paste a link, or share a video from the YouTube app → **MiniPlayer**.
 Choose 1080p / 720p (merged on the phone), 360p, or audio only. Files are saved to `Movies/MiniPlayer`.
 
+### Network streams
+⋮ → **Network stream (URL)**: paste a direct link (`.mp4`, `.mkv`, `.m3u8`, `.mpd`, `rtsp://`). A link you copied is filled in automatically.
+Links you play are saved in **Your links** (long-press to remove), and a few **free test streams** are built in.
+**Settings → Stream buffer**: Low 0.6 s (starts fastest) · Normal 1.5 s · High 5 s · Maximum 10 s (smoothest on weak internet).
+Webpage links (a site's "watch" page) don't play; the player needs the video file or stream itself.
+
 ### Languages
 English (default) and full Hindi. **Settings → Language**: Follow the device / English / हिन्दी.
 
@@ -84,6 +90,7 @@ English (default) and full Hindi. **Settings → Language**: Follow the device /
 
 | Version | Changes |
 |---|---|
+| 4.5 | Network streams: saved links list, free test streams, clipboard paste, and a Stream buffer setting. |
 | 4.4 | Sort videos, NEW and ✓ Watched badges, mark watched/unwatched, remove items from Recently watched, thumbnails for files Android can't preview. |
 | 4.3.1 | Removed the big "Continue watching" card. The round resume button is back on Home. |
 | 4.3 | Simpler Home: search icon, Recently watched row, screenshot-folder button. Screenshots save the plain way again. |
