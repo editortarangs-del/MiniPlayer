@@ -3,7 +3,7 @@
 **A clean, fast video player for Android, with a powerful player inside.**
 It is built on libVLC, so it plays practically anything you put on your phone: HEVC/H.265 (including 10-bit), AV1, VP9, H.264, MKV/MP4/AVI/WebM, AC3/EAC3/DTS/TrueHD audio, and embedded or external subtitles.
 
-Current version: **4.3.1** · Android 8.0 and newer · English and हिन्दी
+Current version: **4.4** · Android 8.0 and newer · English and हिन्दी
 
 ---
 
@@ -29,8 +29,11 @@ Current version: **4.3.1** · Android 8.0 and newer · English and हिन्�
 ### Home
 - Folders with video count and size. Each folder gets its own colour (⋮ → folder options).
 - Videos show a thumbnail, duration, resolution, size and a watched-progress bar with a resume badge.
-- **Recently watched** row at the top.
+- **Recently watched** row at the top (long-press an item → remove it from the row).
 - **Search** (🔍): finds videos by name or folder across the whole library.
+- **Sort videos** (⋮ → Sort): newest, oldest, name, largest or longest first.
+- **NEW** badge on videos added in the last week that you haven't played yet, and **✓ Watched** on videos you finished (⋮ on a video → mark watched / unwatched).
+- Thumbnails even for files Android itself can't preview (e.g. some 10-bit HEVC movies).
 - **Resume button** (round, bottom-right): continues the last video at the same spot.
 - **Screenshot folder** (🖼️): opens `Pictures/MiniPlayer`, where player screenshots are saved.
 - Multi-select: long-press a video to share, move to the Bin or delete several at once.
@@ -81,6 +84,7 @@ English (default) and full Hindi. **Settings → Language**: Follow the device /
 
 | Version | Changes |
 |---|---|
+| 4.4 | Sort videos, NEW and ✓ Watched badges, mark watched/unwatched, remove items from Recently watched, thumbnails for files Android can't preview. |
 | 4.3.1 | Removed the big "Continue watching" card. The round resume button is back on Home. |
 | 4.3 | Simpler Home: search icon, Recently watched row, screenshot-folder button. Screenshots save the plain way again. |
 | 4.1 | Full Hindi translation and a Language setting. |
